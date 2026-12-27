@@ -1,0 +1,13 @@
+{
+  "name": "one-light-each",
+  "description": "Everyone: a picture with one light for every person ever born, and the source it is made from.",
+  "private": true,
+  "license": "CC0-1.0",
+  "scripts": {
+    "build": "node src/build.js . && node src/list.js > PEOPLE.md",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

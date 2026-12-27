@@ -1,0 +1,4 @@
+node_modules
+package-lock.json
+# Made by src/build.js and src/og.js: a page and a picture for each person.
+/everyone/
